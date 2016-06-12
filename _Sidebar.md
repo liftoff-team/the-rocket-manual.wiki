@@ -2,6 +2,7 @@
   * [[Basics]]
   * [[Git Flow]]
   * [[Commit messages]]
+  * [[Pull requests]]
 * **Testing**
   * [[Guidelines]]
   * [[Models]]
