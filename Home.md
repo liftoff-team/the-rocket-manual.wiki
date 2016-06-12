@@ -16,3 +16,6 @@ This Wiki regroups a non exhaustive description of the practices, patterns and p
 
 [Fabien Albi](https://github.com/fabienalbi)
 
+[Xavier Meunier](https://github.com/fabienalbi)
+
+[Emmanuel Louisy-Gabriel](https://github.com/ManyBaby)
