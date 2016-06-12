@@ -3,6 +3,7 @@
   * [[Git Flow]]
   * [[Commit messages]]
   * [[Pull requests]]
+  * [[Kanban]]
 * **Testing**
   * [[Guidelines]]
   * [[Models]]
