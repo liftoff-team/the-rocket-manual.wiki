@@ -4,25 +4,24 @@ This Wiki regroups a non exhaustive description of the practices, patterns and p
 
 ![rocket](http://www.culturalarts.com/wp-content/uploads/2016/05/rocket.jpg)
 
-* [[Home]]
-* [[Workflow]]:
+* **Workflow**
   * [[Basics]]
   * [[Git Flow]]
   * [[Commit messages]]
-* [[Testing]]:
+* **Testing**
   * [[Guidelines]]
   * [[Models]]
   * [[Features]]
-  * [[Tools]]:
+  * **Tools**
     * [[Factory Girl]]
     * [[Faker]]
-* [[Other gems]]:
+* **Other gems**
   * [[Rubocop]]
   * [[Annotate]]
-* [[Dev Tools]]:
+* **Dev Tools**
   * [[Appear]]
   * [[Floobits]]
-* [[Team events]]:
+* **Team events**
   * [[Stand Up]]
   * [[Code Read]]
   * [[Retro]]
