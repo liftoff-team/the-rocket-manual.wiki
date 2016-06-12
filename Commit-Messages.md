@@ -1,4 +1,3 @@
-### Commit Messages
 ##### from [Angular.js contributing guidelines](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#commit-message-format)
 
 Each commit message consists of a **header**, a **body** and a **footer**.  The header has a special
