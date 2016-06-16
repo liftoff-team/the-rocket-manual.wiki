@@ -1,3 +1,5 @@
+# Rubocop
+
 ![rubocop header](https://raw.githubusercontent.com/bbatsov/rubocop/master/logo/rubo-logo-horizontal.png)
 
 [Github link](https://github.com/bbatsov/rubocop)
