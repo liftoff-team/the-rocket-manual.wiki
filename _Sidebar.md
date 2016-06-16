@@ -21,8 +21,6 @@
   * [[Annotate]]
   * [[Devise]]
   * [[Haml-rails]]
-* **Dev Tools**
-  * [[Floobits]]
 * **Team events**
   * [[Stand Up]]
   * [[Code Read]]
