@@ -3,7 +3,10 @@
   * [[Git Flow]]
   * [[Commit messages]]
   * [[Pull requests]]
-  * [[Kanban]]
+  * **Tools**
+    * [[Kanban]]
+    * [[Rubocop]]
+    * [[Annotate]]
 * **Testing**
   * [[Guidelines]]
   * [[Models]]
@@ -16,8 +19,6 @@
     * [[Database Cleaner]]
 * **Other gems**
   * [[Devise]]
-  * [[Rubocop]]
-  * [[Annotate]]
   * [[Haml-rails]]
 * **Dev Tools**
   * [[Appear]]
