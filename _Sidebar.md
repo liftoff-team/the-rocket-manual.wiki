@@ -4,7 +4,7 @@
   * [[Commit messages]]
   * [[Pull requests]]
   * **Tools**
-    * [[Kanban]]
+    * [[Waffle]]
     * [[Appear]]
 * **Testing**
   * [[Guidelines]]
