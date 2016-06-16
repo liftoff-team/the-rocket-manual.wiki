@@ -5,8 +5,7 @@
   * [[Pull requests]]
   * **Tools**
     * [[Kanban]]
-    * [[Rubocop]]
-    * [[Annotate]]
+    * [[Appear]]
 * **Testing**
   * [[Guidelines]]
   * [[Models]]
@@ -18,10 +17,11 @@
     * [[Capybara]]
     * [[Database Cleaner]]
 * **Other gems**
+  * [[Rubocop]]
+  * [[Annotate]]
   * [[Devise]]
   * [[Haml-rails]]
 * **Dev Tools**
-  * [[Appear]]
   * [[Floobits]]
 * **Team events**
   * [[Stand Up]]
