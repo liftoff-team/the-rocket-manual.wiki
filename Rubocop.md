@@ -1,5 +1,7 @@
 ![rubocop header](https://raw.githubusercontent.com/bbatsov/rubocop/master/logo/rubo-logo-horizontal.png)
 
+[Github link](https://github.com/bbatsov/rubocop)
+
 **Description** 
 ***
 Rubocop is a tool that checks if the code written follow the guidelines outlined in the community Ruby Style Guide
