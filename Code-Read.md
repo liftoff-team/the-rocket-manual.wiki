@@ -1,5 +1,9 @@
 # Code read
 
+**Purpose**
+***
+[Read Code Good](https://www.youtube.com/watch?v=mW_xKGUKLpk)
+
 **Timing**
 ***
 
